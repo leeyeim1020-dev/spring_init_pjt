@@ -1,0 +1,17 @@
+# Eclipse 작업 공간 데이터
+.metadata/
+
+# Maven 빌드 결과물
+**/target/
+
+# Java 컴파일 결과물
+*.class
+
+# 임시 파일 및 로그
+*.log
+*.tmp
+
+# 운영체제 파일
+.DS_Store
+Thumbs.db
+desktop.ini
